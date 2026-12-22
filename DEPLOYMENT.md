@@ -24,6 +24,7 @@ python3 -m http.server 8000
 
 - `index.html` / `styles.css` / `script.js`：页面、样式、移动端菜单与年份。
 - `assets/screens/`：900px 宽的 WebP 界面截图，使用 DEMO 虚构数据，来自 App 模拟器。
+- `assets/widgets/`：四种尺寸的主屏幕小组件 WebP 预览（`small`、`medium`、`large`、`xlarge`），课程与考试以待办清单形式显示，使用 DEMO 虚构数据。
 - `assets/apple-touch-icon.png`、`assets/favicon-32.png`、`assets/favicon.ico`：来自 App Icon。
 - `assets/og-cover.png`：1200×630 社交分享封面。
 - 所有安装按钮都指向 <https://testflight.apple.com/join/JnzJgz7x>。
