@@ -1,25 +1,24 @@
 # SUAT Helper 产品页部署
 
-这个目录是可直接部署到 GitHub Pages 的纯静态站点，不需要构建或安装依赖。
+这是可独立上传到 GitHub 的纯静态站点仓库，不需要构建或安装依赖。
 
 ## 本地预览
 
 ```bash
-cd web
 python3 -m http.server 8000
 # 打开 http://localhost:8000
 ```
 
-## 上传到 GitHub 后发布
+## GitHub Pages 发布
 
-仓库已带一个可选工作流：[`../.github/workflows/pages.yml`](../.github/workflows/pages.yml)。
+仓库自带工作流：`.github/workflows/pages.yml`。
 
-1. 把整个仓库（包括 `web/` 和 `.github/workflows/pages.yml`）推送到 GitHub。
+1. 把 `web/` 仓库推送到 GitHub。
 2. 打开仓库 **Settings → Pages → Build and deployment**，把 **Source** 设为 **GitHub Actions**。
-3. 推送到 `main`（或 `master`）后工作流会自动运行；也可以到 **Actions → Deploy product page → Run workflow** 手动触发。
-4. 发布地址通常是 `https://<你的用户名>.github.io/<仓库名>/`。
+3. 推送到 `main`（或 `master`）后工作流会自动部署；也可以在 **Actions → Deploy product page → Run workflow** 手动触发。
+4. 发布地址通常是 `https://<用户名>.github.io/<仓库名>/`。
 
-如果你不使用 Actions，也可以把 `web/` 里的全部文件复制到仓库根目录（或 `docs/`），然后在 Pages 设置里选择对应目录。
+工作流会把当前仓库根目录上传为 Pages 静态站点。如果不使用 Actions，也可以在 Pages 设置里改用「Deploy from a branch」并选择仓库根目录。
 
 ## 内容与资源
 
