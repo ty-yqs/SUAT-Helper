@@ -1017,10 +1017,11 @@ details[open] .faq-toggle::after {
 }
 
 .legal-doc h2 {
-  margin-bottom: 14px;
-  font-size: clamp(1.15rem, 1.8vw, 1.3rem);
-  letter-spacing: -0.015em;
-  line-height: 1.45;
+  margin-bottom: 12px;
+  font-size: 1.04rem;
+  font-weight: 650;
+  letter-spacing: -0.01em;
+  line-height: 1.5;
 }
 
 .legal-doc p {
