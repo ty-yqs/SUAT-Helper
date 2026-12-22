@@ -1212,6 +1212,18 @@ details[open] .faq-toggle::after {
   white-space: nowrap;
 }
 
+.footer-bottom a {
+  color: inherit;
+  text-decoration: none;
+  transition: color 0.18s ease;
+}
+
+.footer-bottom a:hover {
+  color: var(--green);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
 /* Motion */
 
 @media (prefers-reduced-motion: no-preference) {
