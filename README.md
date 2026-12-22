@@ -1,5 +1,7 @@
 # SUAT Helper（深理工助手）
 
+产品页：<https://suathelper.yanqs.me/>
+
 在 iPhone 上查看深圳理工大学的课表、考试安排、成绩和学籍信息。课程和考试可以添加到系统日历，也可以显示在主屏幕小组件里。
 
 [通过 TestFlight 安装](https://testflight.apple.com/join/JnzJgz7x)，需要 iOS 17 或更新版本。SUAT Helper 仅通过 TestFlight 分发。
@@ -42,6 +44,8 @@
 App 只读取教务信息。手机号和短信验证码只提交给学校统一身份认证，登录会话保存在 iPhone 的系统钥匙串。主动同步日历时，App 会请求日历权限。
 
 SUAT Helper 由第三方独立开发，与学校无隶属关系。教务信息以学校教务系统为准。
+
+完整隐私政策见 [privacy.html](privacy.html)。
 
 ## 界面一览
 
