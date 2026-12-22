@@ -26,6 +26,6 @@ python3 -m http.server 8000
 - `assets/screens/`：900px 宽的 WebP 界面截图，使用 DEMO 虚构数据，来自 App 模拟器。
 - `assets/apple-touch-icon.png`、`assets/favicon-32.png`、`assets/favicon.ico`：来自 App Icon。
 - `assets/og-cover.png`：1200×630 社交分享封面。
-- 所有下载按钮都指向 <https://testflight.apple.com/join/JnzJgz7x>。
+- 所有安装按钮都指向 <https://testflight.apple.com/join/JnzJgz7x>。
 
 部署到自定义域名或 `用户名.github.io/仓库名/` 之后，可以把 `index.html` 中 `og:image` 的 `content="assets/og-cover.png"` 改成对应的绝对 URL，以获得更稳定的社交卡片预览。

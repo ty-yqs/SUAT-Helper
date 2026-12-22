@@ -2,7 +2,7 @@
 
 在 iPhone 上查看深圳理工大学的课表、考试安排、成绩和学籍信息。课程和考试可以添加到系统日历。
 
-[通过 TestFlight 安装测试版](https://testflight.apple.com/join/JnzJgz7x)，需要 iOS 17 或更新版本。
+[通过 TestFlight 安装](https://testflight.apple.com/join/JnzJgz7x)，需要 iOS 17 或更新版本。SUAT Helper 仅通过 TestFlight 分发。
 
 <p align="center">
   <img src="assets/og-cover.png" alt="SUAT Helper 介绍与周课表截图" width="820">
