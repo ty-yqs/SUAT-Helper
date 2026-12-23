@@ -7,7 +7,7 @@
 [通过 TestFlight 安装](https://testflight.apple.com/join/JnzJgz7x)，需要 iOS 17 或更新版本。SUAT Helper 仅通过 TestFlight 分发。
 
 <p align="center">
-  <img src="assets/og-cover.png" alt="SUAT Helper 介绍与周课表截图" width="820">
+  <img src="assets/search-assets/universal-16x9-5244x2950.png" alt="SUAT Helper 功能介绍：查课表、考试和成绩，未登录也能查看校园巴士实时到站" width="820">
 </p>
 
 ## 功能

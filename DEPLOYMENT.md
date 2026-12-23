@@ -24,6 +24,7 @@ python3 -m http.server 8000
 
 - `index.html` / `privacy.html` / `styles.css` / `script.js`：页面、隐私政策、样式、移动端菜单与年份。
 - `assets/screens/`：900px 宽的 WebP 界面截图（课表、考试、成绩、学籍、登录、日历同步、校园巴士），使用虚构示例数据，来自 App 模拟器。
+- `assets/search-assets/`：README 使用的 16:9 产品介绍图，来自 `screenshots/zh-Hans/search-assets/` 的 5244 × 2950 中文版本。
 - `assets/widgets/`：四种尺寸的主屏幕小组件 WebP 预览（`small`、`medium`、`large`、`xlarge`），课程与考试以待办清单形式显示，使用 DEMO 虚构数据。
 - `CNAME`：自定义域名 `suathelper.yanqs.me`。
 - `assets/apple-touch-icon.png`、`assets/favicon-32.png`、`assets/favicon.ico`：来自 App Icon。
