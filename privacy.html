@@ -5,12 +5,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <link rel="canonical" href="https://suathelper.yanqs.me/privacy.html">
   <title>隐私政策 · SUAT Helper</title>
-  <meta name="description" content="SUAT Helper 隐私政策：说明 App 如何处理登录信息、教务信息、日历和小组件数据，以及共享对象、保存期限和联系方式。">
+  <meta name="description" content="SUAT Helper 隐私政策：说明 App 如何处理登录信息、教务信息、日历、小组件和校园巴士查询数据，以及共享对象、保存期限和联系方式。">
   <meta name="theme-color" content="#ffffff">
   <meta name="color-scheme" content="light">
   <meta property="og:type" content="article">
   <meta property="og:title" content="SUAT Helper 隐私政策">
-  <meta property="og:description" content="说明 SUAT Helper 如何处理登录信息、教务信息、日历和小组件数据，以及共享对象、保存期限和联系方式。">
+  <meta property="og:description" content="说明 SUAT Helper 如何处理登录信息、教务信息、日历、小组件和校园巴士查询数据，以及共享对象、保存期限和联系方式。">
   <meta property="og:url" content="https://suathelper.yanqs.me/privacy.html">
   <meta property="og:image" content="https://suathelper.yanqs.me/assets/og-cover.png">
   <link rel="icon" href="assets/favicon.ico" sizes="any">
@@ -59,19 +59,20 @@
 
           <section>
             <h2>一、我们收集哪些信息</h2>
-            <p>本 App 不设开发者服务器，不会把你的个人信息上传给开发者，也未接入第三方广告、统计或崩溃分析 SDK。以下信息只会在你的设备上处理，或在你主动操作时直接提交给学校系统：</p>
+            <p>本 App 不设开发者服务器，不会把你的个人信息上传给开发者，也未接入第三方广告、统计或崩溃分析 SDK。以下信息只会在你的设备上处理，或在你主动操作时直接提交给学校系统；使用“巴士”查询时，还会向第三方车来了提交站点查询信息：</p>
             <ul>
               <li><strong>登录信息：</strong>手机号、短信验证码（短信登录时）；使用浏览器登录时，账号和密码仅在学校统一身份认证页面中输入并直接提交给学校，本 App 不读取、不保存密码。登录成功后仅在系统钥匙串中保存登录会话（SESSION）；验证码不保存。</li>
               <li><strong>教务信息：</strong>课表、考试安排、成绩和学籍信息（姓名、学号、院系、专业、书院）。这些信息从学校教务系统读取，用于在 App 内展示、离线查看、同步到系统日历，以及生成主屏幕小组件。</li>
               <li><strong>日历信息：</strong>只有在你主动点击“同步课表到日历”或“同步考试到日历”并授权后，本 App 才会访问系统日历，用于写入或替换本 App 生成的课程、考试日程；不会读取或上传其他日程。</li>
               <li><strong>小组件数据：</strong>为显示主屏幕小组件，本 App 会把当前所选学期的课表、考试和更新时间写入 App 与小组件共享的 App Group 容器；其中不包含登录会话、手机号、成绩和学籍信息。</li>
+              <li><strong>定位信息：</strong>只有在你进入“巴士”标签页并授权系统定位后，本 App 才会读取设备当前位置，在本机用于计算离你最近的校园巴士站。设备当前位置不会上传给开发者，也不会发送给车来了。查询到站信息时，本 App 只把当前选择的站点坐标、城市 ID 和一个每次使用巴士功能时随机生成的请求标识发送给车来了（web.chelaile.net.cn）。关闭定位权限后仍可手动选择站点。</li>
             </ul>
-            <p>本 App 不收集设备标识符、精确位置、通讯录、照片等信息，也不进行跨 App 跟踪。</p>
+            <p>本 App 不收集设备标识符、通讯录、照片等信息，也不进行跨 App 跟踪。</p>
           </section>
 
           <section>
             <h2>二、用途</h2>
-            <p>上述信息仅用于提供登录、课表/考试/成绩/学籍查看、离线查看、日历同步和主屏幕小组件功能，以及在你联系我们时回复问题。不会用于广告、用户画像或其他与这些功能无关的用途。</p>
+            <p>上述信息仅用于提供登录、课表/考试/成绩/学籍查看、离线查看、日历同步、校园巴士到站查询和主屏幕小组件功能，以及在你联系我们时回复问题。不会用于广告、用户画像或其他与这些功能无关的用途。</p>
           </section>
 
           <section>
@@ -79,6 +80,7 @@
             <ul>
               <li>为完成登录和读取教务信息，短信登录时提交的手机号、短信验证码，以及登录会话会直接提交给 SUAT 统一身份认证及教务系统；浏览器登录时，账号和密码只在学校官方登录页面中输入并直接提交给学校，本 App 不读取、不保存密码。学校系统按其自身的隐私政策处理这些信息。</li>
               <li>你主动使用日历同步时，相关课程或考试日程会写入你授权使用的本机系统日历。</li>
+              <li>使用“巴士”查询实时到站时，本 App 会把当前选择的站点坐标、城市 ID 和随机请求标识发送给车来了（web.chelaile.net.cn）以获取到站数据。车来了是独立的第三方服务，并非学校官方服务；其数据处理适用其自身的隐私政策。</li>
               <li>如果你通过邮箱联系我们，我们会收到你的邮箱地址和邮件内容，这些内容仅用于回复你的问题。</li>
             </ul>
             <p>除上述情形外，我们不会向任何第三方出售、出租、共享或转让你的个人信息。</p>
@@ -93,6 +95,7 @@
               <li><strong>登录会话（SESSION）：</strong>保存在系统钥匙串中，直至你在 App 内退出登录或会话失效。卸载 App 后，iOS 可能不会自动删除钥匙串中的数据。</li>
               <li><strong>教务信息：</strong>保存在本机 App 沙盒中；刷新时覆盖，退出登录时删除。</li>
               <li><strong>小组件数据：</strong>保存在 App Group 共享容器中；刷新时覆盖，退出登录时删除。</li>
+              <li><strong>定位信息：</strong>不会上传给开发者，也不保存在本 App 中；只在“巴士”页使用期间用于计算最近的校园巴士站。到站查询结果只保存在内存中，退出 App 后不再保留。</li>
               <li><strong>已写入系统日历的课程、考试日程：</strong>保存在你授权的系统日历中，直至你手动删除或再次同步替换；卸载 App 不会自动删除这些日程。</li>
             </ul>
           </section>
@@ -100,6 +103,7 @@
           <section>
             <h2>五、你的控制</h2>
             <p>在 App 的「我的」中，你可以刷新数据或退出登录。退出登录会清除系统钥匙串中的登录会话、本地教务信息和小组件数据，并返回登录页。若要删除已写入系统日历的日程，请在系统日历中删除，或重新同步本 App 的日程。</p>
+            <p>你可以在 iOS 设置中随时开启或关闭本 App 的定位权限；关闭定位后仍可在“巴士”页手动选择站点。</p>
             <p>你可以通过下方邮箱联系我们，提出查询、更正或删除等请求；我们会在合理期限内答复。</p>
           </section>
 
