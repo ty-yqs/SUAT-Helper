@@ -5,13 +5,13 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <link rel="canonical" href="https://suathelper.yanqs.me/">
   <title>SUAT Helper</title>
-  <meta name="description" content="在 iPhone 上查看深圳理工大学的课表、考试安排、成绩和学籍信息，也可以将课表和考试添加到系统日历或主屏幕小组件。仅可通过 TestFlight 安装。">
+  <meta name="description" content="在 iPhone 上查看深圳理工大学课表、考试安排、成绩和学籍，还能无需登录查看深理工校园巴士 A/B 线实时到站。支持系统日历与主屏幕小组件。仅可通过 TestFlight 安装。">
   <meta name="theme-color" content="#ffffff">
   <meta name="color-scheme" content="light">
   <meta property="og:type" content="website">
   <meta property="og:title" content="SUAT Helper">
   <meta property="og:url" content="https://suathelper.yanqs.me/">
-  <meta property="og:description" content="用 iPhone 查深圳理工大学课表、考试和成绩，把课表和考试加到系统日历，也可以放到主屏幕小组件。">
+  <meta property="og:description" content="用 iPhone 查深圳理工大学课表、考试和成绩，无需登录查看校园巴士实时到站，也可以把课表和考试加到系统日历或主屏幕小组件。">
   <meta property="og:image" content="https://suathelper.yanqs.me/assets/og-cover.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -55,7 +55,7 @@
       <div class="container hero-grid">
         <div class="hero-copy">
           <h1 id="hero-title">查课表、<br><span class="accent">考试和成绩</span></h1>
-          <p class="hero-lead">使用深圳理工大学统一身份认证登录。除了查教务信息，还可以把课表和考试加到 iPhone 日历，或放到主屏幕小组件。</p>
+          <p class="hero-lead">无需登录即可查看深理工校园巴士 A/B 线的实时到站；登录学校统一身份认证后，还能查课表、考试、成绩和学籍，并把课表和考试加到 iPhone 日历或主屏幕小组件。</p>
           <div class="hero-actions">
             <a class="button button--primary" href="https://testflight.apple.com/join/JnzJgz7x" target="_blank" rel="noopener noreferrer">
               通过 TestFlight 安装
@@ -86,12 +86,12 @@
             <p>从教务系统读取课表、考试、成绩和学籍信息。</p>
           </li>
           <li>
-            <h2>离线查看</h2>
-            <p>没网时也能看上次保存的信息。</p>
+            <h2>免登录查巴士</h2>
+            <p>未登录也能查看深理工校园巴士 A/B 线实时到站。</p>
           </li>
           <li>
-            <h2>手动刷新</h2>
-            <p>下拉页面，或在「我的」里点「刷新数据」。</p>
+            <h2>离线查看</h2>
+            <p>登录后，没网也能看上次保存的教务信息。</p>
           </li>
           <li>
             <h2>系统日历</h2>
@@ -106,6 +106,21 @@
         <header class="section-heading">
           <h2 id="features-title">App 功能</h2>
         </header>
+
+        <article class="feature feature--flip" aria-labelledby="feature-bus-title">
+          <div class="feature-copy">
+            <h3 id="feature-bus-title">校园巴士</h3>
+            <p class="feature-desc">深理工校园巴士 A/B 线实时到站，无需登录也能查。</p>
+            <ul class="feature-points">
+              <li>自动选中离你最近的校园巴士站，也可以手动切换。</li>
+              <li>显示还有几站、约几分钟和预计到站时间，每 20 秒刷新。</li>
+            </ul>
+          </div>
+          <figure class="feature-visual">
+            <img src="assets/screens/bus.webp" width="900" height="1957" alt="校园巴士页面：已定位到深理工天璇楼，显示 A 线约 5 分钟、还有 3 站、预计 18:42 到站。" loading="lazy" decoding="async">
+            <figcaption>示例数据</figcaption>
+          </figure>
+        </article>
 
         <article class="feature" aria-labelledby="feature-timetable-title">
           <div class="feature-copy">
@@ -261,6 +276,10 @@
               <p>App 只读取教务信息与巴士到站信息。选课、退课等操作请到学校教务系统办理。</p>
             </li>
             <li>
+              <h3>未登录也能查巴士</h3>
+              <p>未登录时五个标签页都可以打开，只有校园巴士页面有内容；课表、考试和成绩为空，可在「我的」页登录。</p>
+            </li>
+            <li>
               <h3>使用学校统一身份认证</h3>
               <p>短信登录时，手机号和短信验证码只提交给学校统一身份认证；浏览器登录时，密码只在学校官方页面中输入。登录会话保存在 iPhone 的系统钥匙串。</p>
             </li>
@@ -299,8 +318,16 @@
             <div class="faq-answer"><p>SUAT Helper 由第三方独立开发，与学校无隶属关系。课表、考试安排和成绩请以学校通知和教务系统为准。</p></div>
           </details>
           <details>
+            <summary>需要登录吗？不登录能看什么？<span class="faq-toggle" aria-hidden="true"></span></summary>
+            <div class="faq-answer"><p>不登录也可以使用：默认进入「巴士」，查看深理工校园巴士 A/B 线的实时到站；课表、考试、成绩页面也可以打开，但内容为空。「我的」页可以随时点「登录」。</p></div>
+          </details>
+          <details>
+            <summary>校园巴士数据来自哪里？<span class="faq-toggle" aria-hidden="true"></span></summary>
+            <div class="faq-answer"><p>巴士到站数据来自车来了，仅供参考，并非学校官方服务。定位只在手机本机用于选择最近的校园巴士站，查询时只发送所选站点的坐标；关闭定位后仍可手动换站。</p></div>
+          </details>
+          <details>
             <summary>怎么查看最新的教务信息？<span class="faq-toggle" aria-hidden="true"></span></summary>
-            <div class="faq-answer"><p>首次登录时，App 会联网读取教务信息。之后打开 App 或切换学期、周次时，显示的是上次保存的内容。要更新，可以下拉刷新，或在「我的」里点「刷新数据」。</p></div>
+            <div class="faq-answer"><p>登录后首次打开时，App 会联网读取教务信息。之后打开 App 或切换学期、周次时，显示的是上次保存的内容。要更新，可以下拉刷新，或在「我的」里点「刷新数据」。</p></div>
           </details>
           <details>
             <summary>登录时提示需要修改密码怎么办？<span class="faq-toggle" aria-hidden="true"></span></summary>
@@ -308,7 +335,7 @@
           </details>
           <details>
             <summary>刷新时提示登录已过期，还能看吗？<span class="faq-toggle" aria-hidden="true"></span></summary>
-            <div class="faq-answer"><p>可以。在弹窗里点「暂不登录，继续浏览」，就能继续看上次保存的内容。重新打开 App 也能看，需要更新时可点页面顶部的「重新登录」。</p></div>
+            <div class="faq-answer"><p>不能查看旧的教务缓存。登录过期后，App 会清除本机快照并回到登录页；重新登录即可恢复。未登录时仍可以查看校园巴士到站信息。</p></div>
           </details>
           <details>
             <summary>换个学期再同步，之前的日程还在吗？<span class="faq-toggle" aria-hidden="true"></span></summary>
