@@ -37,9 +37,9 @@
         <a href="index.html#calendar">日历同步</a>
         <a href="index.html#privacy">数据与隐私</a>
         <a href="index.html#faq">常见问题</a>
-        <a class="nav-download" href="https://testflight.apple.com/join/JnzJgz7x" target="_blank" rel="noopener noreferrer">
-          TestFlight 安装
-          <svg width="13" height="13" viewBox="0 0 13 13" aria-hidden="true"><path d="M2.5 10.5 10.5 2.5M4.5 2.5h6v6" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <a class="nav-download" href="index.html#download">
+          下载 App
+          <svg width="13" height="13" viewBox="0 0 13 13" aria-hidden="true"><path d="M6.5 1.5v7.2M3.5 6l3 3 3-3M2 11.5h9" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
         </a>
       </nav>
     </div>
@@ -51,7 +51,7 @@
         <header class="legal-head">
           <p class="legal-kicker">法律信息</p>
           <h1 id="privacy-policy-title">SUAT Helper 隐私政策</h1>
-          <p class="legal-meta">更新日期：2026年12月23日</p>
+          <p class="legal-meta">更新日期：2026年12月26日</p>
         </header>
 
         <div class="legal-doc">
@@ -61,10 +61,10 @@
             <h2>一、我们收集哪些信息</h2>
             <p>本 App 不设开发者服务器，不会把你的个人信息上传给开发者，也未接入第三方广告、统计或崩溃分析 SDK。以下信息只会在你的设备上处理，或在你主动操作时直接提交给学校系统；使用“巴士”查询时，还会向第三方车来了提交站点查询信息：</p>
             <ul>
-              <li><strong>登录信息：</strong>手机号、短信验证码（短信登录时）；使用浏览器登录时，账号和密码仅在学校统一身份认证页面中输入并直接提交给学校，本 App 不读取、不保存密码。登录成功后仅在系统钥匙串中保存登录会话（SESSION）；验证码不保存。</li>
+              <li><strong>登录信息：</strong>手机号、短信验证码（短信登录时）；使用浏览器登录时，账号和密码仅在学校统一身份认证页面中输入并直接提交给学校，本 App 不读取、不保存密码。登录成功后，iOS 版仅在系统钥匙串中保存登录会话（SESSION），Android 版使用 Android Keystore 加密后保存在 App 私有存储中；验证码不保存。</li>
               <li><strong>教务信息：</strong>课表、考试安排、成绩和学籍信息（姓名、学号、院系、专业、书院）。这些信息从学校教务系统读取，用于在 App 内展示、离线查看、同步到系统日历，以及生成主屏幕小组件。</li>
               <li><strong>日历信息：</strong>只有在你主动点击“同步课表到日历”或“同步考试到日历”并授权后，本 App 才会访问系统日历，用于写入或替换本 App 生成的课程、考试日程；不会读取或上传其他日程。</li>
-              <li><strong>小组件数据：</strong>为显示主屏幕小组件，本 App 会把当前所选学期的课表、考试和更新时间写入 App 与小组件共享的 App Group 容器；其中不包含登录会话、手机号、成绩和学籍信息。</li>
+              <li><strong>小组件数据：</strong>为显示主屏幕小组件，本 App 会把当前所选学期的课表、考试和更新时间写入 App 与小组件共享的存储（iOS 为 App Group 容器，Android 为 App 私有目录）；其中不包含登录会话、手机号、成绩和学籍信息。</li>
               <li><strong>定位信息：</strong>只有在你进入“巴士”标签页并授权系统定位后，本 App 才会读取设备当前位置，在本机用于计算离你最近的校园巴士站。设备当前位置不会上传给开发者，也不会发送给车来了。查询到站信息时，本 App 只把当前选择的站点坐标、城市 ID 和一个每次使用巴士功能时随机生成的请求标识发送给车来了（web.chelaile.net.cn）。关闭定位权限后仍可手动选择站点。</li>
             </ul>
             <p>本 App 不收集设备标识符、通讯录、照片等信息，也不进行跨 App 跟踪。</p>
@@ -92,9 +92,9 @@
             <ul>
               <li><strong>手机号、短信验证码：</strong>不保存在本 App 中。</li>
               <li><strong>密码：</strong>使用浏览器登录时，密码只在学校统一身份认证页面中输入并直接提交给学校；本 App 不读取、不保存密码。</li>
-              <li><strong>登录会话（SESSION）：</strong>保存在系统钥匙串中，直至你在 App 内退出登录或会话失效。卸载 App 后，iOS 可能不会自动删除钥匙串中的数据。</li>
+              <li><strong>登录会话（SESSION）：</strong>iOS 版保存在系统钥匙串中，Android 版使用 Android Keystore 中的设备专属密钥加密后保存在 App 私有存储中，直至你在 App 内退出登录或会话失效。卸载 App 后，iOS 可能不会自动删除钥匙串中的数据；Android 卸载 App 或清除应用数据时删除。</li>
               <li><strong>教务信息：</strong>保存在本机 App 沙盒中；刷新时覆盖，退出登录时删除。</li>
-              <li><strong>小组件数据：</strong>保存在 App Group 共享容器中；刷新时覆盖，退出登录时删除。</li>
+              <li><strong>小组件数据：</strong>保存在 App 与小组件共享的存储中（iOS 为 App Group 容器，Android 为 App 私有目录）；刷新时覆盖，退出登录时删除。</li>
               <li><strong>定位信息：</strong>不会上传给开发者，也不保存在本 App 中；只在“巴士”页使用期间用于计算最近的校园巴士站。到站查询结果只保存在内存中，退出 App 后不再保留。</li>
               <li><strong>已写入系统日历的课程、考试日程：</strong>保存在你授权的系统日历中，直至你手动删除或再次同步替换；卸载 App 不会自动删除这些日程。</li>
             </ul>
@@ -102,8 +102,8 @@
 
           <section>
             <h2>五、你的控制</h2>
-            <p>在 App 的「我的」中，你可以刷新数据或退出登录。退出登录会清除系统钥匙串中的登录会话、本地教务信息和小组件数据，并返回登录页。若要删除已写入系统日历的日程，请在系统日历中删除，或重新同步本 App 的日程。</p>
-            <p>你可以在 iOS 设置中随时开启或关闭本 App 的定位权限；关闭定位后仍可在“巴士”页手动选择站点。</p>
+            <p>在 App 的「我的」中，你可以刷新数据或退出登录。退出登录会清除系统安全存储（iOS 系统钥匙串 / Android Keystore）中的登录会话、本地教务信息和小组件数据，并回到未登录状态。若要删除已写入系统日历的日程，请在系统日历中删除，或重新同步本 App 的日程。</p>
+            <p>你可以在系统设置中随时开启或关闭本 App 的定位权限（iOS：设置 → SUAT Helper；Android：设置 → 应用 → SUAT Helper → 权限）；关闭定位后仍可在“巴士”页手动选择站点。</p>
             <p>你可以通过下方邮箱联系我们，提出查询、更正或删除等请求；我们会在合理期限内答复。</p>
           </section>
 
@@ -137,7 +137,7 @@
         <a href="index.html#privacy">数据与隐私</a>
         <a href="privacy.html" aria-current="page">隐私政策</a>
         <a href="index.html#faq">常见问题</a>
-        <a href="index.html#download">TestFlight 安装</a>
+        <a href="index.html#download">下载 App</a>
       </nav>
     </div>
     <div class="container footer-bottom">

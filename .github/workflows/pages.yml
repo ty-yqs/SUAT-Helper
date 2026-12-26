@@ -3,6 +3,11 @@ name: Deploy product page
 on:
   push:
     branches: [main, master]
+  # The page's Android snapshot comes from the public update manifest. Refresh
+  # and redeploy it periodically so a newly published APK shows up without a
+  # manual site change. A push or workflow_dispatch also refreshes it.
+  schedule:
+    - cron: "*/15 * * * *"
   workflow_dispatch:
 
 permissions:
@@ -20,6 +25,10 @@ jobs:
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
+      - name: Refresh Android version snapshot
+        # Keep the checked-in snapshot if the update service is unavailable.
+        continue-on-error: true
+        run: python3 refresh_android_manifest.py
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
       - name: Upload static page

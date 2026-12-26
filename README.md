@@ -2,9 +2,9 @@
 
 产品页：<https://suathelper.yanqs.me/>
 
-在 iPhone 上查看深圳理工大学的课表、考试安排、成绩、学籍信息，以及深理工校园巴士 A/B 线实时到站。课程和考试可以添加到系统日历，也可以显示在主屏幕小组件里。未登录也能查看巴士到站。
+在 iOS 与 Android 手机上查看深圳理工大学的课表、考试安排、成绩、学籍信息，以及深理工校园巴士 A/B 线实时到站。课程和考试可以添加到系统日历，也可以显示在主屏幕小组件里。未登录也能查看巴士到站。
 
-[通过 TestFlight 安装](https://testflight.apple.com/join/JnzJgz7x)，需要 iOS 17 或更新版本。SUAT Helper 仅通过 TestFlight 分发。
+iPhone 用户可前往 [App Store](https://apps.apple.com/us/app/suat-helper/id6850269451) 下载，需要 iOS 17 或更新版本。Android 用户可在[产品页下载区](https://suathelper.yanqs.me/#download)下载最新版 APK，需要 Android 8.0 或更新版本；页面会自动读取当前最新版本并直接下载。
 
 <p align="center">
   <img src="assets/search-assets/product-page-header-21x9-3840x1646.png" alt="SUAT Helper 功能介绍：查课表、考试和成绩，未登录也能查看校园巴士实时到站" width="820">
@@ -24,7 +24,7 @@
 
 提供小号、中号、大号和超大号四种尺寸。小组件把接下来的课程与考试排成待办清单：小号显示下一节课和下一场考试，中号、大号和超大号按时间列出更多项目。
 
-小组件跟随 App 当前选择的学期，读取 App 保存在本机的课表和考试，不单独联网。iPhone 的 4×6 超大号需要 iOS 27 或更新版本，iPad 也提供超大号。
+小组件跟随 App 当前选择的学期，读取 App 保存在本机的课表和考试，不单独联网。iPhone 的 4×6 超大号需要 iOS 27 或更新版本，iPad 也提供超大号；Android 版也提供四种尺寸。
 
 <p align="center">
   <img src="assets/widgets/xlarge.webp" width="240" alt="SUAT Helper 超大号小组件：课程与考试以待办清单形式显示">
@@ -44,7 +44,7 @@
 
 ## 数据与隐私
 
-App 只读取教务信息和校园巴士到站信息。手机号和短信验证码只提交给学校统一身份认证，登录会话保存在 iPhone 的系统钥匙串。主动同步日历时，App 会请求日历权限。巴士页的定位只在手机本机用于选择最近站点，查询时只发送所选站点坐标。
+App 只读取教务信息和校园巴士到站信息。手机号和短信验证码只提交给学校统一身份认证，登录会话在 iOS 上保存在系统钥匙串，在 Android 上使用 Android Keystore 加密后保存在 App 私有存储中。主动同步日历时，App 会请求日历权限。巴士页的定位只在手机本机用于选择最近站点，查询时只发送所选站点坐标。
 
 SUAT Helper 由第三方独立开发，与学校无隶属关系。教务信息以学校教务系统为准。
 
