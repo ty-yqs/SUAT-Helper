@@ -4,7 +4,7 @@
 
 在 iOS 与 Android 手机上查看深圳理工大学的课表、考试安排、成绩、学籍信息，以及深理工校园巴士 A/B 线实时到站。课程和考试可以添加到系统日历，也可以显示在主屏幕小组件里。未登录也能查看巴士到站。
 
-iPhone 用户可前往 [App Store](https://apps.apple.com/us/app/suat-helper/id6850269451) 下载，需要 iOS 17 或更新版本。Android 用户可在[产品页下载区](https://suathelper.yanqs.me/#download)下载最新版 APK，需要 Android 8.0 或更新版本；页面会自动读取当前最新版本并直接下载。
+iPhone 用户可前往 [App Store](https://apps.apple.com/us/app/suat-helper/id6850269451) 下载，需要 iOS 17 或更新版本。点击 App Store 按钮后，页面还会弹出「没跳转？」提示，提供用默认浏览器打开主页、复制主页链接和在 App Store 搜索「SUAT Helper」的兜底方法。Android 用户可在[产品页下载区](https://suathelper.yanqs.me/#download)下载最新版 APK，需要 Android 8.0 或更新版本；页面会自动读取当前最新版本并直接下载。
 
 <p align="center">
   <img src="assets/search-assets/product-page-header-21x9-3840x1646.png" alt="SUAT Helper 功能介绍：查课表、考试和成绩，未登录也能查看校园巴士实时到站" width="820">

@@ -29,6 +29,10 @@ python3 refresh_android_manifest.py
 
 工作流会把当前仓库根目录上传为 Pages 静态站点。如果不使用 Actions，也可以在 Pages 设置里改用「Deploy from a branch」并选择仓库根目录；这种方式不会自动刷新 Android 版本快照，需要发布新版本后手动执行 `python3 refresh_android_manifest.py` 并提交。
 
+## App Store 兜底提示
+
+首页两个 App Store 按钮带有 `data-app-store-download`。点击时 `script.js` 保持链接的默认跳转行为，同时用原生 `<dialog>` 打开「没跳转？」提示：引导用户用默认浏览器访问主页、复制主页链接（`https://suathelper.yanqs.me/`），或在 App Store 搜索「SUAT Helper」。弹窗支持右上角关闭、`知道了`、按 `Esc` 和点击遮罩关闭，复制按钮有成功/失败反馈。
+
 ## Android 版本信息
 
 网页不直接读取云端的 `latest.json`，而是读取同源的 `android-latest.json`：
@@ -52,7 +56,7 @@ python3 refresh_android_manifest.py
 
 ## 内容与资源
 
-- `index.html` / `privacy.html` / `styles.css` / `script.js`：页面、隐私政策、样式、移动端菜单、年份与 Android 下载按钮。
+- `index.html` / `privacy.html` / `styles.css` / `script.js`：页面、隐私政策、样式、移动端菜单、年份、Android 下载按钮与 App Store 兜底弹窗。
 - `refresh_android_manifest.py` / `android-latest.json`：从云端更新清单生成网页使用的 Android 下载版本快照。
 - `assets/screens/`：900px 宽的 WebP 界面截图（课表、考试、成绩、学籍、登录、日历同步、校园巴士），使用虚构示例数据，来自 App 模拟器。
 - `assets/search-assets/`：README 使用的 21:9 产品页头图，来自 `screenshots/zh-Hans/search-assets/` 的 3840 × 1646 中文版本。

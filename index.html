@@ -57,7 +57,7 @@
           <h1 id="hero-title">查课表、<br><span class="accent">考试和成绩</span></h1>
           <p class="hero-lead">无需登录即可查看深理工校园巴士 A/B 线的实时到站；登录学校统一身份认证后，还能查课表、考试、成绩和学籍，并把课表和考试加到系统日历或主屏幕小组件。</p>
           <div class="hero-actions">
-            <a class="button button--primary" href="https://apps.apple.com/us/app/suat-helper/id6850269451" target="_blank" rel="noopener noreferrer">
+            <a class="button button--primary" href="https://apps.apple.com/us/app/suat-helper/id6850269451" target="_blank" rel="noopener noreferrer" data-app-store-download>
               App Store 下载
               <svg width="15" height="15" viewBox="0 0 15 15" aria-hidden="true"><path d="M3 12 12 3M5 3h7v7" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
             </a>
@@ -369,7 +369,7 @@
         <div class="download-options">
           <div class="download-option">
             <p class="download-option-label">iPhone · iOS</p>
-            <a class="button button--light" href="https://apps.apple.com/us/app/suat-helper/id6850269451" target="_blank" rel="noopener noreferrer">
+            <a class="button button--light" href="https://apps.apple.com/us/app/suat-helper/id6850269451" target="_blank" rel="noopener noreferrer" data-app-store-download>
               App Store 下载
               <svg width="15" height="15" viewBox="0 0 15 15" aria-hidden="true"><path d="M3 12 12 3M5 3h7v7" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
             </a>
@@ -411,5 +411,41 @@
       <p>© <span data-year>2026</span> SUAT Helper · <a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener noreferrer">粤ICP备2025496586号-1</a></p>
     </div>
   </footer>
+
+  <dialog class="appstore-fallback" data-appstore-fallback aria-modal="true" aria-labelledby="appstore-fallback-title" aria-describedby="appstore-fallback-desc">
+    <div class="appstore-fallback__panel">
+      <div class="appstore-fallback__top">
+        <p class="appstore-fallback__kicker">iPhone · App Store</p>
+        <button class="appstore-fallback__close" type="button" aria-label="关闭提示" data-appstore-close>
+          <svg width="15" height="15" viewBox="0 0 15 15" aria-hidden="true"><path d="m3 3 9 9M12 3l-9 9" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+      <h2 id="appstore-fallback-title">没跳转？</h2>
+      <p class="appstore-fallback__lead" id="appstore-fallback-desc">如果还没有打开 App Store，可以试试下面两种方式：</p>
+      <ol class="appstore-fallback__steps">
+        <li>
+          <span class="appstore-fallback__num" aria-hidden="true">01</span>
+          <div>
+            <h3>用默认浏览器打开主页</h3>
+            <p>如果是在微信、QQ 等 App 内打开的，请点右上角「···」或「⋮」，选择「在默认浏览器中打开」或「在浏览器中打开」；也可以复制主页链接，粘贴到 Safari 或手机自带的浏览器中打开。</p>
+            <div class="appstore-fallback__link-row">
+              <a class="appstore-fallback__link" href="https://suathelper.yanqs.me/" target="_blank" rel="noopener noreferrer">https://suathelper.yanqs.me/</a>
+              <button class="appstore-fallback__copy" type="button" data-copy-homepage>复制主页链接</button>
+            </div>
+            <p class="appstore-fallback__copy-status" role="status" aria-live="polite" data-copy-status></p>
+          </div>
+        </li>
+        <li>
+          <span class="appstore-fallback__num" aria-hidden="true">02</span>
+          <div>
+            <h3>在 App Store 搜索</h3>
+            <p>打开 App Store，搜索「<strong>SUAT Helper</strong>」，即可找到并下载。</p>
+          </div>
+        </li>
+      </ol>
+      <p class="appstore-fallback__footnote">需要 iOS 17 或更新版本</p>
+      <button class="button button--primary appstore-fallback__done" type="button" data-appstore-close>知道了</button>
+    </div>
+  </dialog>
 </body>
 </html>

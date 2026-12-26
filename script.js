@@ -50,6 +50,104 @@
     node.textContent = String(new Date().getFullYear());
   });
 
+  const appStoreLinks = document.querySelectorAll("[data-app-store-download]");
+  const appStoreDialog = document.querySelector("[data-appstore-fallback]");
+  if (
+    appStoreLinks.length &&
+    appStoreDialog &&
+    typeof appStoreDialog.showModal === "function"
+  ) {
+    const HOMEPAGE_URL = "https://suathelper.yanqs.me/";
+    const copyButton = appStoreDialog.querySelector("[data-copy-homepage]");
+    const copyStatus = appStoreDialog.querySelector("[data-copy-status]");
+    let copyResetTimer = 0;
+
+    const openAppStoreFallback = () => {
+      if (appStoreDialog.open) return;
+      appStoreDialog.showModal();
+      document.body.classList.add("dialog-open");
+    };
+
+    const closeAppStoreFallback = () => {
+      if (appStoreDialog.open) appStoreDialog.close();
+    };
+
+    appStoreLinks.forEach((link) => {
+      link.addEventListener("click", (event) => {
+        if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+        // The link still opens the App Store normally. Show the fallback too,
+        // because in-app browsers may block the jump.
+        openAppStoreFallback();
+      });
+    });
+
+    appStoreDialog.querySelectorAll("[data-appstore-close]").forEach((button) => {
+      button.addEventListener("click", closeAppStoreFallback);
+    });
+
+    appStoreDialog.addEventListener("click", (event) => {
+      if (event.target === appStoreDialog) closeAppStoreFallback();
+    });
+
+    appStoreDialog.addEventListener("close", () => {
+      document.body.classList.remove("dialog-open");
+      window.clearTimeout(copyResetTimer);
+      if (copyButton) copyButton.textContent = "复制主页链接";
+      if (copyStatus) copyStatus.textContent = "";
+    });
+
+    const fallbackCopy = () =>
+      new Promise((resolve, reject) => {
+        const field = document.createElement("textarea");
+        field.value = HOMEPAGE_URL;
+        field.setAttribute("readonly", "");
+        field.setAttribute("aria-hidden", "true");
+        field.style.position = "fixed";
+        field.style.top = "0";
+        field.style.left = "-9999px";
+        field.style.opacity = "0";
+        appStoreDialog.appendChild(field);
+        field.focus();
+        field.select();
+        field.setSelectionRange(0, field.value.length);
+        let copied = false;
+        try {
+          copied = document.execCommand("copy");
+        } catch (error) {
+          copied = false;
+        }
+        field.remove();
+        if (copyButton) copyButton.focus({ preventScroll: true });
+        if (copied) resolve();
+        else reject(new Error("Copy failed"));
+      });
+
+    const copyHomepageLink = () => {
+      if (navigator.clipboard && window.isSecureContext) {
+        return navigator.clipboard.writeText(HOMEPAGE_URL).catch(fallbackCopy);
+      }
+      return fallbackCopy();
+    };
+
+    if (copyButton) {
+      copyButton.addEventListener("click", () => {
+        copyHomepageLink()
+          .then(() => {
+            window.clearTimeout(copyResetTimer);
+            copyButton.textContent = "已复制";
+            if (copyStatus) copyStatus.textContent = "主页链接已复制，请粘贴到默认浏览器中打开。";
+            copyResetTimer = window.setTimeout(() => {
+              copyButton.textContent = "复制主页链接";
+              if (copyStatus) copyStatus.textContent = "";
+            }, 3000);
+          })
+          .catch(() => {
+            if (copyStatus) copyStatus.textContent = "复制失败，请长按上方的链接手动复制。";
+          });
+      });
+    }
+  }
+
   const androidLinks = document.querySelectorAll("[data-android-download]");
   if (!androidLinks.length) return;
 
