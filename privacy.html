@@ -1,13 +1,14 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="zh-CN">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <link rel="canonical" href="https://suathelper.yanqs.me/privacy.html">
   <title>隐私政策 · SUAT Helper</title>
   <meta name="description" content="SUAT Helper 隐私政策：说明 App 如何处理登录信息、教务信息、日历、小组件和校园巴士查询数据，以及共享对象、保存期限和联系方式。">
-  <meta name="theme-color" content="#ffffff">
-  <meta name="color-scheme" content="light">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#f2f2f7" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
   <meta property="og:type" content="article">
   <meta property="og:title" content="SUAT Helper 隐私政策">
   <meta property="og:description" content="说明 SUAT Helper 如何处理登录信息、教务信息、日历、小组件和校园巴士查询数据，以及共享对象、保存期限和联系方式。">
@@ -25,21 +26,19 @@
   <header class="site-header" data-header>
     <div class="container header-inner">
       <a class="brand" href="index.html" aria-label="SUAT Helper，返回首页">
-        <img src="assets/icon-64.png" width="34" height="34" alt="">
+        <img src="assets/icon-64.png" width="30" height="30" alt="">
         <span>SUAT Helper</span>
       </a>
-      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
-        菜单
-      </button>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">菜单</button>
       <nav class="site-nav" id="primary-nav" aria-label="页面导航">
         <a href="index.html#features">功能</a>
         <a href="index.html#widgets">小组件</a>
-        <a href="index.html#calendar">日历同步</a>
-        <a href="index.html#privacy">数据与隐私</a>
+        <a href="index.html#calendar">日历</a>
+        <a href="index.html#privacy">隐私</a>
         <a href="index.html#faq">常见问题</a>
         <a class="nav-download" href="index.html#download">
           下载 App
-          <svg width="13" height="13" viewBox="0 0 13 13" aria-hidden="true"><path d="M6.5 1.5v7.2M3.5 6l3 3 3-3M2 11.5h9" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg>
         </a>
       </nav>
     </div>
@@ -47,84 +46,101 @@
 
   <main id="main">
     <article class="legal-page" aria-labelledby="privacy-policy-title">
-      <div class="container legal-layout">
+      <div class="container">
         <header class="legal-head">
           <p class="legal-kicker">法律信息</p>
           <h1 id="privacy-policy-title">SUAT Helper 隐私政策</h1>
           <p class="legal-meta">更新日期：2026年12月27日</p>
         </header>
 
-        <div class="legal-doc">
-          <p class="legal-lead">SUAT Helper（以下简称“本 App”）是由个人开发者提供的第三方工具，与 SUAT 无隶属关系。本政策说明本 App 如何处理你的个人信息，以及你可以如何管理这些信息。</p>
+        <div class="legal-grid">
+          <aside class="legal-toc" aria-label="本页目录">
+            <h2>本页目录</h2>
+            <nav aria-label="隐私政策章节">
+              <a href="#section-collect">收集的信息</a>
+              <a href="#section-use">用途</a>
+              <a href="#section-sharing">共享对象</a>
+              <a href="#section-retention">保存期限</a>
+              <a href="#section-control">你的控制</a>
+              <a href="#section-updates">政策更新</a>
+              <a href="#section-contact">联系方式</a>
+            </nav>
+          </aside>
 
-          <section>
-            <h2>一、我们收集哪些信息</h2>
-            <p>本 App 不设开发者服务器，不会把你的个人信息上传给开发者。Android 版会在你同意本隐私政策后启用百度移动统计 SDK 收集使用统计信息（见下方“使用统计”）；在你同意前不会启动该项统计。除使用统计外，以下信息只会在你的设备上处理，或在你主动操作时直接提交给学校系统；使用“巴士”查询时，还会向第三方车来了提交站点查询信息：</p>
-            <ul>
-              <li><strong>登录信息：</strong>手机号、短信验证码（短信登录时）；使用浏览器登录时，账号和密码仅在学校统一身份认证页面中输入并直接提交给学校，本 App 不读取、不保存密码。登录成功后，iOS 版仅在系统钥匙串中保存登录会话（SESSION），Android 版使用 Android Keystore 加密后保存在 App 私有存储中；验证码不保存。</li>
-              <li><strong>教务信息：</strong>课表、考试安排、成绩和学籍信息（姓名、学号、院系、专业、书院）。这些信息从学校教务系统读取，用于在 App 内展示、离线查看、同步到系统日历，以及生成主屏幕小组件。</li>
-              <li><strong>日历信息：</strong>只有在你主动点击“同步课表到日历”或“同步考试到日历”并授权后，本 App 才会访问系统日历，用于写入或替换本 App 生成的课程、考试日程；不会读取或上传其他日程。</li>
-              <li><strong>小组件数据：</strong>为显示主屏幕小组件，本 App 会把当前所选学期的课表、考试和更新时间写入 App 与小组件共享的存储（iOS 为 App Group 容器，Android 为 App 私有目录）；其中不包含登录会话、手机号、成绩和学籍信息。</li>
-              <li><strong>定位信息：</strong>只有在你进入“巴士”标签页并授权系统定位后，本 App 才会读取设备当前位置，在本机用于计算离你最近的校园巴士站。设备当前位置不会上传给开发者，也不会发送给车来了。查询到站信息时，本 App 只把当前选择的站点坐标、城市 ID 和一个每次使用巴士功能时随机生成的请求标识发送给车来了（web.chelaile.net.cn）。关闭定位权限后仍可手动选择站点。</li>
-              <li><strong>使用统计（仅 Android 版）：</strong>在你同意本隐私政策后，百度移动统计 SDK（北京百度网讯科技有限公司提供）会收集设备型号、设备品牌与制造商、操作系统版本、屏幕分辨率、语言、网络类型、设备标识符（如 Android ID、OAID，具体以《百度统计隐私政策》为准）、应用版本、应用启动与页面访问记录，以及用于传输统计数据的网络信息（如 IP 地址）；如 App 发生崩溃，还会收集崩溃日志。这些信息用于了解 App 的使用情况、改进功能和排查崩溃，不用于广告或用户画像。我们不会主动向该 SDK 提供你的手机号、登录会话、学号、成绩或学籍信息，也未开启其位置信息采集。</li>
-            </ul>
-            <p>除 Android 版上述使用统计外，本 App 不收集设备标识符、通讯录、照片等信息，也不进行跨 App 跟踪。</p>
-          </section>
+          <div class="legal-card">
+            <p class="legal-lead">SUAT Helper（以下简称“本 App”）是由个人开发者提供的第三方工具，与 SUAT 无隶属关系。本政策说明本 App 如何处理你的个人信息，以及你可以如何管理这些信息。</p>
 
-          <section>
-            <h2>二、用途</h2>
-            <p>上述信息仅用于提供登录、课表/考试/成绩/学籍查看、离线查看、日历同步、校园巴士到站查询和主屏幕小组件功能，了解 Android 版的使用情况以改进功能和排查崩溃，以及在你联系我们时回复问题。不会用于广告、用户画像或其他与这些功能无关的用途。</p>
-          </section>
+            <div class="legal-doc">
+              <section id="section-collect">
+                <h2>一、我们收集哪些信息</h2>
+                <p>本 App 不设开发者服务器，不会把你的个人信息上传给开发者。Android 版会在你同意本隐私政策后启用百度移动统计 SDK 收集使用统计信息（见下方“使用统计”）；在你同意前不会启动该项统计。除使用统计外，以下信息只会在你的设备上处理，或在你主动操作时直接提交给学校系统；使用“巴士”查询时，还会向第三方车来了提交站点查询信息：</p>
+                <ul>
+                  <li><strong>登录信息：</strong>手机号、短信验证码（短信登录时）；使用浏览器登录时，账号和密码仅在学校统一身份认证页面中输入并直接提交给学校，本 App 不读取、不保存密码。登录成功后，iOS 版仅在系统钥匙串中保存登录会话（SESSION），Android 版使用 Android Keystore 加密后保存在 App 私有存储中；验证码不保存。</li>
+                  <li><strong>教务信息：</strong>课表、考试安排、成绩和学籍信息（姓名、学号、院系、专业、书院）。这些信息从学校教务系统读取，用于在 App 内展示、离线查看、同步到系统日历，以及生成主屏幕小组件。</li>
+                  <li><strong>日历信息：</strong>只有在你主动点击“同步课表到日历”或“同步考试到日历”并授权后，本 App 才会访问系统日历，用于写入或替换本 App 生成的课程、考试日程；不会读取或上传其他日程。</li>
+                  <li><strong>小组件数据：</strong>为显示主屏幕小组件，本 App 会把当前所选学期的课表、考试和更新时间写入 App 与小组件共享的存储（iOS 为 App Group 容器，Android 为 App 私有目录）；其中不包含登录会话、手机号、成绩和学籍信息。</li>
+                  <li><strong>定位信息：</strong>只有在你进入“巴士”标签页并授权系统定位后，本 App 才会读取设备当前位置，在本机用于计算离你最近的校园巴士站。设备当前位置不会上传给开发者，也不会发送给车来了。查询到站信息时，本 App 只把当前选择的站点坐标、城市 ID 和一个每次使用巴士功能时随机生成的请求标识发送给车来了（web.chelaile.net.cn）。关闭定位权限后仍可手动选择站点。</li>
+                  <li><strong>使用统计（仅 Android 版）：</strong>在你同意本隐私政策后，百度移动统计 SDK（北京百度网讯科技有限公司提供）会收集设备型号、设备品牌与制造商、操作系统版本、屏幕分辨率、语言、网络类型、设备标识符（如 Android ID、OAID，具体以《百度统计隐私政策》为准）、应用版本、应用启动与页面访问记录，以及用于传输统计数据的网络信息（如 IP 地址）；如 App 发生崩溃，还会收集崩溃日志。这些信息用于了解 App 的使用情况、改进功能和排查崩溃，不用于广告或用户画像。我们不会主动向该 SDK 提供你的手机号、登录会话、学号、成绩或学籍信息，也未开启其位置信息采集。</li>
+                </ul>
+                <p>除 Android 版上述使用统计外，本 App 不收集设备标识符、通讯录、照片等信息，也不进行跨 App 跟踪。</p>
+              </section>
 
-          <section>
-            <h2>三、共享对象</h2>
-            <ul>
-              <li>为完成登录和读取教务信息，短信登录时提交的手机号、短信验证码，以及登录会话会直接提交给 SUAT 统一身份认证及教务系统；浏览器登录时，账号和密码只在学校官方登录页面中输入并直接提交给学校，本 App 不读取、不保存密码。学校系统按其自身的隐私政策处理这些信息。</li>
-              <li>你主动使用日历同步时，相关课程或考试日程会写入你授权使用的本机系统日历。</li>
-              <li>使用“巴士”查询实时到站时，本 App 会把当前选择的站点坐标、城市 ID 和随机请求标识发送给车来了（web.chelaile.net.cn）以获取到站数据。车来了是独立的第三方服务，并非学校官方服务；其数据处理适用其自身的隐私政策。</li>
-              <li><strong>使用统计（仅 Android 版）：</strong>上述统计信息会由百度移动统计 SDK 传输给北京百度网讯科技有限公司（百度）。百度是独立的第三方服务提供者，其对这些信息的收集、存储和使用适用其自身的隐私政策。除完成统计外，我们不会向百度提供你的手机号、登录会话、学号、成绩或学籍信息。</li>
-              <li>如果你通过邮箱联系我们，我们会收到你的邮箱地址和邮件内容，这些内容仅用于回复你的问题。</li>
-            </ul>
-            <p>除上述情形外，我们不会向任何第三方出售、出租、共享或转让你的个人信息。</p>
-            <p>学校统一身份认证平台的隐私政策：<a href="https://sso.suat-sz.edu.cn/gravity-login/#/protocol?type=privacy" target="_blank" rel="noopener noreferrer">《SUAT 统一认证平台隐私政策》</a></p>
-            <p>百度统计隐私政策：<a href="https://tongji.baidu.com/web/help/article?id=330&amp;type=0" target="_blank" rel="noopener noreferrer">《百度统计隐私政策》</a></p>
-          </section>
+              <section id="section-use">
+                <h2>二、用途</h2>
+                <p>上述信息仅用于提供登录、课表/考试/成绩/学籍查看、离线查看、日历同步、校园巴士到站查询和主屏幕小组件功能，了解 Android 版的使用情况以改进功能和排查崩溃，以及在你联系我们时回复问题。不会用于广告、用户画像或其他与这些功能无关的用途。</p>
+              </section>
 
-          <section>
-            <h2>四、保存期限</h2>
-            <ul>
-              <li><strong>手机号、短信验证码：</strong>不保存在本 App 中。</li>
-              <li><strong>密码：</strong>使用浏览器登录时，密码只在学校统一身份认证页面中输入并直接提交给学校；本 App 不读取、不保存密码。</li>
-              <li><strong>登录会话（SESSION）：</strong>iOS 版保存在系统钥匙串中，Android 版使用 Android Keystore 中的设备专属密钥加密后保存在 App 私有存储中，直至你在 App 内退出登录或会话失效。卸载 App 后，iOS 可能不会自动删除钥匙串中的数据；Android 卸载 App 或清除应用数据时删除。</li>
-              <li><strong>教务信息：</strong>保存在本机 App 沙盒中；刷新时覆盖，退出登录时删除。</li>
-              <li><strong>小组件数据：</strong>保存在 App 与小组件共享的存储中（iOS 为 App Group 容器，Android 为 App 私有目录）；刷新时覆盖，退出登录时删除。</li>
-              <li><strong>定位信息：</strong>不会上传给开发者，也不保存在本 App 中；只在“巴士”页使用期间用于计算最近的校园巴士站。到站查询结果只保存在内存中，退出 App 后不再保留。</li>
-              <li><strong>使用统计（仅 Android 版）：</strong>统计日志由百度移动统计 SDK 按百度统计的规则在设备本地缓存并发送给百度，由百度依据其隐私政策在中华人民共和国境内保存和处理；本 App 自身的业务存储不保存这些统计日志。具体保存期限和删除方式以《百度统计隐私政策》为准。</li>
-              <li><strong>已写入系统日历的课程、考试日程：</strong>保存在你授权的系统日历中，直至你手动删除或再次同步替换；卸载 App 不会自动删除这些日程。</li>
-            </ul>
-          </section>
+              <section id="section-sharing">
+                <h2>三、共享对象</h2>
+                <ul>
+                  <li>为完成登录和读取教务信息，短信登录时提交的手机号、短信验证码，以及登录会话会直接提交给 SUAT 统一身份认证及教务系统；浏览器登录时，账号和密码只在学校官方登录页面中输入并直接提交给学校，本 App 不读取、不保存密码。学校系统按其自身的隐私政策处理这些信息。</li>
+                  <li>你主动使用日历同步时，相关课程或考试日程会写入你授权使用的本机系统日历。</li>
+                  <li>使用“巴士”查询实时到站时，本 App 会把当前选择的站点坐标、城市 ID 和随机请求标识发送给车来了（web.chelaile.net.cn）以获取到站数据。车来了是独立的第三方服务，并非学校官方服务；其数据处理适用其自身的隐私政策。</li>
+                  <li><strong>使用统计（仅 Android 版）：</strong>上述统计信息会由百度移动统计 SDK 传输给北京百度网讯科技有限公司（百度）。百度是独立的第三方服务提供者，其对这些信息的收集、存储和使用适用其自身的隐私政策。除完成统计外，我们不会向百度提供你的手机号、登录会话、学号、成绩或学籍信息。</li>
+                  <li>如果你通过邮箱联系我们，我们会收到你的邮箱地址和邮件内容，这些内容仅用于回复你的问题。</li>
+                </ul>
+                <p>除上述情形外，我们不会向任何第三方出售、出租、共享或转让你的个人信息。</p>
+                <p>学校统一身份认证平台的隐私政策：<a href="https://sso.suat-sz.edu.cn/gravity-login/#/protocol?type=privacy" target="_blank" rel="noopener noreferrer">《SUAT 统一认证平台隐私政策》</a></p>
+                <p>百度统计隐私政策：<a href="https://tongji.baidu.com/web/help/article?id=330&amp;type=0" target="_blank" rel="noopener noreferrer">《百度统计隐私政策》</a></p>
+              </section>
 
-          <section>
-            <h2>五、你的控制</h2>
-            <p>在 App 的「我的」中，你可以刷新数据或退出登录。退出登录会清除系统安全存储（iOS 系统钥匙串 / Android Keystore）中的登录会话、本地教务信息和小组件数据，并回到未登录状态；Android 版还会同时停止使用统计并清除统计同意记录。若要删除已写入系统日历的日程，请在系统日历中删除，或重新同步本 App 的日程。</p>
-            <p>Android 版的使用统计只在你于登录页勾选同意本隐私政策并点击登录（短信或浏览器登录入口）后启用；在你同意前（包括仅以游客身份使用巴士功能时）不会启动。退出登录即停止统计并撤回该项同意；你也可以通过卸载 App 或清除应用数据停止后续采集。你可以在《百度统计隐私政策》中了解如何向百度行使相关权利，或通过下方邮箱联系我们。</p>
-            <p>你可以在系统设置中随时开启或关闭本 App 的定位权限（iOS：设置 → SUAT Helper；Android：设置 → 应用 → SUAT Helper → 权限）；关闭定位后仍可在“巴士”页手动选择站点。</p>
-            <p>你可以通过下方邮箱联系我们，提出查询、更正或删除等请求；我们会在合理期限内答复。</p>
-          </section>
+              <section id="section-retention">
+                <h2>四、保存期限</h2>
+                <ul>
+                  <li><strong>手机号、短信验证码：</strong>不保存在本 App 中。</li>
+                  <li><strong>密码：</strong>使用浏览器登录时，密码只在学校统一身份认证页面中输入并直接提交给学校；本 App 不读取、不保存密码。</li>
+                  <li><strong>登录会话（SESSION）：</strong>iOS 版保存在系统钥匙串中，Android 版使用 Android Keystore 中的设备专属密钥加密后保存在 App 私有存储中，直至你在 App 内退出登录或会话失效。卸载 App 后，iOS 可能不会自动删除钥匙串中的数据；Android 卸载 App 或清除应用数据时删除。</li>
+                  <li><strong>教务信息：</strong>保存在本机 App 沙盒中；刷新时覆盖，退出登录时删除。</li>
+                  <li><strong>小组件数据：</strong>保存在 App 与小组件共享的存储中（iOS 为 App Group 容器，Android 为 App 私有目录）；刷新时覆盖，退出登录时删除。</li>
+                  <li><strong>定位信息：</strong>不会上传给开发者，也不保存在本 App 中；只在“巴士”页使用期间用于计算最近的校园巴士站。到站查询结果只保存在内存中，退出 App 后不再保留。</li>
+                  <li><strong>使用统计（仅 Android 版）：</strong>统计日志由百度移动统计 SDK 按百度统计的规则在设备本地缓存并发送给百度，由百度依据其隐私政策在中华人民共和国境内保存和处理；本 App 自身的业务存储不保存这些统计日志。具体保存期限和删除方式以《百度统计隐私政策》为准。</li>
+                  <li><strong>已写入系统日历的课程、考试日程：</strong>保存在你授权的系统日历中，直至你手动删除或再次同步替换；卸载 App 不会自动删除这些日程。</li>
+                </ul>
+              </section>
 
-          <section>
-            <h2>六、政策更新</h2>
-            <p>本政策如有变更，会在本页面或网站更新，并修改顶部日期；涉及重大变化时，会在页面或 App 内明显提示。</p>
-          </section>
+              <section id="section-control">
+                <h2>五、你的控制</h2>
+                <p>在 App 的「我的」中，你可以刷新数据或退出登录。退出登录会清除系统安全存储（iOS 系统钥匙串 / Android Keystore）中的登录会话、本地教务信息和小组件数据，并回到未登录状态；Android 版还会同时停止使用统计并清除统计同意记录。若要删除已写入系统日历的日程，请在系统日历中删除，或重新同步本 App 的日程。</p>
+                <p>Android 版的使用统计只在你于登录页勾选同意本隐私政策并点击登录（短信或浏览器登录入口）后启用；在你同意前（包括仅以游客身份使用巴士功能时）不会启动。退出登录即停止统计并撤回该项同意；你也可以通过卸载 App 或清除应用数据停止后续采集。你可以在《百度统计隐私政策》中了解如何向百度行使相关权利，或通过下方邮箱联系我们。</p>
+                <p>你可以在系统设置中随时开启或关闭本 App 的定位权限（iOS：设置 → SUAT Helper；Android：设置 → 应用 → SUAT Helper → 权限）；关闭定位后仍可在“巴士”页手动选择站点。</p>
+                <p>你可以通过下方邮箱联系我们，提出查询、更正或删除等请求；我们会在合理期限内答复。</p>
+              </section>
 
-          <section>
-            <h2>七、联系方式</h2>
-            <p>yanqs</p>
-            <p>邮箱：<a href="mailto:yan.qs@foxmail.com">yan.qs@foxmail.com</a></p>
-          </section>
+              <section id="section-updates">
+                <h2>六、政策更新</h2>
+                <p>本政策如有变更，会在本页面或网站更新，并修改顶部日期；涉及重大变化时，会在页面或 App 内明显提示。</p>
+              </section>
+
+              <section id="section-contact">
+                <h2>七、联系方式</h2>
+                <p>yanqs</p>
+                <p>邮箱：<a href="mailto:yan.qs@foxmail.com">yan.qs@foxmail.com</a></p>
+              </section>
+            </div>
+
+            <p class="legal-back"><a class="text-link" href="index.html">← 返回首页</a></p>
+          </div>
         </div>
-
-        <p class="legal-back"><a class="text-link" href="index.html">← 返回首页</a></p>
       </div>
     </article>
   </main>
@@ -132,7 +148,7 @@
   <footer class="site-footer">
     <div class="container footer-top">
       <a class="brand brand--footer" href="index.html" aria-label="SUAT Helper，返回首页">
-        <img src="assets/icon-64.png" width="30" height="30" alt="">
+        <img src="assets/icon-64.png" width="26" height="26" alt="">
         <span>SUAT Helper</span>
       </a>
       <nav class="footer-nav" aria-label="页脚导航">

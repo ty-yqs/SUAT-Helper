@@ -46,6 +46,49 @@
     });
   }
 
+  const featureRoot = document.querySelector("[data-feature-tabs]");
+  if (featureRoot) {
+    const tabs = Array.from(featureRoot.querySelectorAll('[role="tab"]'));
+    const panels = Array.from(featureRoot.querySelectorAll('[role="tabpanel"]'));
+
+    const activateTab = (tab, moveFocus) => {
+      const targetId = tab.getAttribute("aria-controls");
+
+      tabs.forEach((item) => {
+        const isSelected = item === tab;
+        item.setAttribute("aria-selected", String(isSelected));
+        item.tabIndex = isSelected ? 0 : -1;
+      });
+
+      panels.forEach((panel) => {
+        panel.hidden = panel.id !== targetId;
+      });
+
+      if (moveFocus) tab.focus();
+    };
+
+    tabs.forEach((tab, index) => {
+      tab.addEventListener("click", () => activateTab(tab, false));
+
+      tab.addEventListener("keydown", (event) => {
+        let nextIndex = index;
+
+        if (event.key === "ArrowRight") nextIndex = (index + 1) % tabs.length;
+        else if (event.key === "ArrowLeft") nextIndex = (index - 1 + tabs.length) % tabs.length;
+        else if (event.key === "Home") nextIndex = 0;
+        else if (event.key === "End") nextIndex = tabs.length - 1;
+        else return;
+
+        event.preventDefault();
+        activateTab(tabs[nextIndex], true);
+      });
+    });
+
+    const initialTab =
+      tabs.find((tab) => tab.getAttribute("aria-selected") === "true") || tabs[0];
+    if (initialTab) activateTab(initialTab, false);
+  }
+
   document.querySelectorAll("[data-year]").forEach((node) => {
     node.textContent = String(new Date().getFullYear());
   });
@@ -60,6 +103,12 @@
     const HOMEPAGE_URL = "https://suathelper.yanqs.me/";
     const copyButton = appStoreDialog.querySelector("[data-copy-homepage]");
     const copyStatus = appStoreDialog.querySelector("[data-copy-status]");
+    const setCopyButtonLabel = (text) => {
+      if (!copyButton) return;
+      const label = copyButton.querySelector("span");
+      if (label) label.textContent = text;
+      else copyButton.textContent = text;
+    };
     let copyResetTimer = 0;
 
     const openAppStoreFallback = () => {
@@ -92,7 +141,7 @@
     appStoreDialog.addEventListener("close", () => {
       document.body.classList.remove("dialog-open");
       window.clearTimeout(copyResetTimer);
-      if (copyButton) copyButton.textContent = "复制主页链接";
+      setCopyButtonLabel("复制主页链接");
       if (copyStatus) copyStatus.textContent = "";
     });
 
@@ -134,10 +183,10 @@
         copyHomepageLink()
           .then(() => {
             window.clearTimeout(copyResetTimer);
-            copyButton.textContent = "已复制";
+            setCopyButtonLabel("已复制");
             if (copyStatus) copyStatus.textContent = "主页链接已复制，请粘贴到默认浏览器中打开。";
             copyResetTimer = window.setTimeout(() => {
-              copyButton.textContent = "复制主页链接";
+              setCopyButtonLabel("复制主页链接");
               if (copyStatus) copyStatus.textContent = "";
             }, 3000);
           })
